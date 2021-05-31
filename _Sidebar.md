@@ -1,5 +1,4 @@
 **WIKI**
-* [home](https://github.com/JangHyeonJun2/picturespot/wiki)
 
 **📌 Project**
 * [API 설계](https://github.com/JangHyeonJun2/picturespot/wiki/API-%EC%84%A4%EA%B3%84)
